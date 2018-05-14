@@ -1,7 +1,3 @@
-# Welcome to the MXNet-im2rec_tutorial wiki!
-
-这个简单的例子主要介绍了如何在 mxnet 中使用 im2rec 来进行mx.image.ImageIter 和 ImageDetIter操作，并且介绍了如何使用 im2rec 制作自己的图像检测数据集。OK，开始吧，首先请准备好im2rec。https://github.com/apache/incubator-mxnet/blob/master/tools/im2rec.py
-
 学完目标检测之后一直想要用自己的数据跑一下模型看看，结果被im2rec坑了好久，看了网上的一些帖子，又回头看了一下源码，终于算是搞懂了。在这里写一下自己遇到的那些坑。
 
 im2rec.py可以实现两种功能，一是制作相应的lst，而是制作rec文件。
