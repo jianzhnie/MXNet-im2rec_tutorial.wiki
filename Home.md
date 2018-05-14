@@ -9,12 +9,12 @@ im2rec.py可以实现两种功能，一是制作相应的lst，而是制作rec�
 
 1.使用im2rec制作lst文件
 调用make_list()方法获得的,其中涉及四个参数：
-* recursive：是否递归访问子目录，如果存在多个目录可以设置该参数。
+* recursive：是否递归访问子目录，如果存在多个目录可以设置该参数
 * list：:脚本默认为False，所以制作lst时应设置为True
 * prefix：需要生成的lst文件的前缀
 * root：指定数据集的根目录，其子目录为图片或进一步的子目录
 
-示例： python im2rec.py 41 --recursive=True --list=True test data/images
+示例： python im2rec.py --recursive=True --list=True test data/images
 
 坑： 不管是相对路径还是绝对路径，路径的格式错误后都会导致生成的lst文件为空。
 
