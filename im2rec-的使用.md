@@ -49,14 +49,13 @@ im2rec.py可以实现两种功能，一是制作相应的lst，而是制作rec�
 附录：目标识别相关lst的格式说明
 0 4 5 640 480 1 0.1 0.2 0.8 0.9 2 0.5 0.3 0.6 0.8 data/xxx.jpg
 
-（以上为一行中的数据，数据间使用 /t 分割）
+以上为一行中的数据，数据间使用 /t 分割
 
 index A B [extra header] (object0), (object1) …   image_path
 
-index：图片序号
-A：头字段宽度（minimum2，大小为2+extra header的宽度。
-extra header：附加字段部分，可选，多为输入图片的width&height。
-B：label字段的宽度，通常情况下为5（一个label+四个坐标数值）。
-object：标记字段，由一个label+四个坐标数值组成。
+* index：图片序号 
+* A：头字段宽度（minimum2，大小为2+extra header的宽度。extra header：附加字段部分，可选，多为输入图片的width&height。
+* B：label字段的宽度，通常情况下为5（一个label+四个坐标数值）。
+* object：标记字段，由一个label+四个坐标数值组成。
 
 折腾了大半天的教训==遇到错误不要慌，对着错误去找代码看一般都能找得到原因。
