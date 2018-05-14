@@ -1,9 +1,6 @@
 # Welcome to the MXNet-im2rec_tutorial wiki!
 
-这个简单的例子主要介绍了如何在 mxnet 中使用 im2rec 来进行mx.image.ImageIter and ImageDetIter操作，并且介绍了如何使用im2rec制作自己的图像检测数据集。OK，开始吧，首先请准备好im2rec。
-
-** this simple tutorial will introduce how to use im2rec for mx.image.ImageIter and ImageDetIter and how to use im2rec for COCO DataSet**
-ok let's start but prepare your im2rec first
+**这个简单的例子主要介绍了如何在 mxnet 中使用 im2rec 来进行mx.image.ImageIter 和 ImageDetIter操作，并且介绍了如何使用 im2rec 制作自己的图像检测数据集。OK，开始吧，首先请准备好im2rec。
 https://github.com/apache/incubator-mxnet/blob/master/tools/im2rec.py
 
 this simple tutorial will introduce how to use im2rec for mx.image.ImageIter and ImageDetIter and how to use im2rec for COCO DataSet ok let's start but prepare your im2rec first https://github.com/apache/incubator-mxnet/blob/master/tools/im2rec.py
