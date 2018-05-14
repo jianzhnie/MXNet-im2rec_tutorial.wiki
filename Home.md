@@ -1,4 +1,4 @@
-# Welcome to the MXNet-im2rec_tutorial wiki!　# 
+# Welcome to the MXNet-im2rec_tutorial wiki!
 
 ×××这个简单的例子主要介绍了如何在mxnet中使用 im2rec 来进行mx.image.ImageIter and ImageDetIter操作，并且介绍了如何使用im2rec制作自己的图像检测数据集。OK，开始吧，首先请准备好im2rec。×××
 
